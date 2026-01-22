@@ -3,6 +3,7 @@ import { Calendar, Clock, ArrowRight, BookOpen } from "lucide-react"
 import Link from "next/link"
 import { blogPosts, blogCategories } from "@/lib/blog-data"
 import BlogGrid from "./BlogGrid"
+import BackButton from "@/components/back-button"
 
 export const metadata: Metadata = {
   title: "Blog | Karvensen",
@@ -13,6 +14,10 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <div className="min-h-screen bg-white">
+      {/* Back Button */}
+      <div className="fixed top-6 left-6 z-50">
+        <BackButton href="/" />
+      </div>
       {/* Hero Section with Animated Background */}
       <section className="relative py-32 overflow-hidden bg-gray-900">
         {/* Video Background */}
@@ -30,12 +35,6 @@ export default function BlogPage() {
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            {/* Premium Badge */}
-            <div className="inline-flex items-center gap-2 px-6 py-3 bg-white/90 backdrop-blur-md border border-gray-300 text-gray-900 rounded-full text-sm font-semibold mb-8 shadow-lg shadow-gray-200/50 hover:shadow-xl hover:shadow-gray-300/50 hover:scale-105 transition-all duration-300">
-              <BookOpen className="h-4 w-4" />
-              <span>Insights & Updates</span>
-            </div>
-            
             {/* Main Heading with Green & Black */}
             <h1 className="text-6xl md:text-7xl font-bold mb-8 leading-tight">
               <span className="text-white">The KarVenSen </span>
